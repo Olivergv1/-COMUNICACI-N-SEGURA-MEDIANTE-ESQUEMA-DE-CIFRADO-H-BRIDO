@@ -1,0 +1,3 @@
+prueba de mensaje cifrado - tarea sistemas distribuidos
+clave: utm_sd_2026
+mensaje de prueba para verificar el envio cifrado entre cliente y servidor
